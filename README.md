@@ -110,15 +110,6 @@ Two interactive dashboards were created featuring:
 
 ---
 
-## 🚀 Future Improvements
-
-* Integrate climate projections 🌡️
-* Apply machine learning models for prediction 🤖
-* Use satellite-based datasets 🛰️
-* Improve weighting methodology
-
----
-
 ## 🛠️ Technologies Used
 
 * **Python (Pandas, NumPy)**
