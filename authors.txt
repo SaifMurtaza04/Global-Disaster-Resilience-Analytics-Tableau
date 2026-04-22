@@ -1,0 +1,10 @@
+The authors contributed to this work as follows:
+
+Mahd Kazmi sourced, preprocessed, and merged the first two datasets used in the study.
+Saif Murtaza sourced, preprocessed, and merged the remaining datasets incorporated into the unified analytical framework.
+
+Both authors collaboratively developed the feature engineering logic and composite index formulations (DII, RRS, CRI, SEVI, REI) during joint working sessions conducted via Google Meet.
+
+For the visualization components, the Choropleth Map and Treemap, packed bubbles were designed and implemented by Mahd Kazmi, while the Trellis Plot, RRS Time-Series Chart, and Damage vs. Recovery Scatter Plot were created by Saif Murtaza.
+
+Dashboard layout, integration, refinement, and interactive design were collaboratively completed by both authors.
